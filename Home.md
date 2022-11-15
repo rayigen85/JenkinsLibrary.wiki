@@ -24,3 +24,12 @@ SonarCube prüfen für Code analysis
 https://www.jenkins.io/solutions/python/
 
 Cloud Config für Docker unter Agenten anlegen, so muss man nicht agent {docker{label 'xy} } angeben sondern man kann dann agent {label 'docker_host'} machen
+
+
+
+
+@Library('testPipeLine_ray') _
+
+testPipeLine_ray {
+    branch_name = "develop"
+}
